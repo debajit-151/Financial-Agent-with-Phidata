@@ -1,0 +1,9 @@
+streamlit
+openai
+yfinance
+duckduckgo-search
+python-dotenv
+lancedb
+streamlit
+python-dotenv
+phidata
